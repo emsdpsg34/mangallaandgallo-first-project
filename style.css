@@ -1,0 +1,153 @@
+header {
+    background-color: lightslategray;
+}
+
+body {
+    background-color: white;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0px;
+}
+
+main {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    font-size: 1rem;
+}
+
+h2 {
+    font-size: 2rem;
+    text-align: center;
+    color: black;
+}
+
+footer{
+    background-color: mediumslateblue;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+header > img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.navbar ul {
+    list-style-type: none;
+    background-color: lightcoral;
+    padding: 0px;
+    margin: 0px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover {
+    background-color: rgb(233, 88, 88);
+}
+
+nav li {
+    display: inline-block;
+}
+
+section {
+    display: flex;
+}
+
+article {
+    flex: 1;
+}
+
+.subscription-container {
+    background: darkturquoise;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(red, green, blue, alpha);
+    text-align: center;
+    width: 100%;
+    max-width: 1300px;
+}
+
+.subscription-container h2 {
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    color: #333;
+}
+
+.subscription-container input {
+    width: 250%;
+    padding: 0.8rem;
+    margin: 0.5rem 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.subscription-container input:focus {
+    border-color: salmon;
+}
+
+.subscription-container button {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 1rem;
+    background-color: aqua;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.subscription-container button:hover {
+    background-color: cornflowerblue;
+}
+
+a {
+    color: orangered;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+
+.h2-container:hover {
+    transition: 2s ease;
+    transform: rotateX(360deg);
+}
+
+.spoc-container:hover {
+    transition: 2s ease;
+    transform: rotateX(360deg);
+}
+
+.classiclook-container:hover {
+    transition: 2s ease;
+    transform: rotateX(360deg);
+}
+
+.h2-container {
+    background-color: paleturquoise;
+}
+
+.spoc-container {
+    background-color: paleturquoise;
+}
+
+.classiclook-container {
+    background-color: paleturquoise;
+}

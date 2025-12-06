@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf=8">
+    <meta name="viewport" content="width-device-width, initial scale=1" />
+
+    <title>Mangata and Gallo</title>
+    <meta name="description" content="A brief description">
+    <meta name="author" content="Mangata and Gallo">
+
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+<header>
+    <img src="4@3x.png">
+</header>
+<nav>
+    <ul>
+    <li><a href="html.html">Home</a></li>
+    <li><a href="products.html">Our Products</a></li>
+    <li><a href="signup.html">Sign Up</a></li>
+    <li><a href="about.html">About Us</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section>
+        <article>
+            <h1>Heading 1</h1>
+            <p>
+                Lorem ipsum dolor sit amen,
+            </p>
+        </article>
+    </section>
+    <section>
+        <article>
+            <h2>Heading 2</h2>
+            <p>
+                Lorem ipsum dolor sit amen,
+            </p>
+        </article>
+    </section>
+    <section>
+        <article>
+            <h2>Heading 2</h2>
+            <p>
+                Lorem ipsum dolor sit amen,
+            </p>
+        </article>
+    </section>
+</main>
+<footer>
+    <div>
+        <img src="2@3x.png">
+    </div>
+    <div>
+        <p>
+            Copyright Mangata and Gallo
+        </p>
+    </div>
+</footer>
+</body>
+</html>
